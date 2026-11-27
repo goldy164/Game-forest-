@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>جري في الغابة</title>
+<style>
+:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#050c08;--card:#0f1c14;--line:#2a4232;--fg:#e8f0ea;--mute:#9bb0a0;--red:#ff3b3b}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:radial-gradient(ellipse at 50% 0%,#12301c 0%,var(--bg) 65%) fixed var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+main{max-width:520px;margin:0 auto;padding:28px 18px 40px}
+h1{margin:6px 0 4px;font-size:34px;text-align:center;letter-spacing:1px}
+h1 span{color:var(--red);text-shadow:0 0 18px #ff3b3b66}
+.sub{text-align:center;color:var(--mute);margin:0 0 26px;font-size:15px}
+h2{font-size:17px;margin:26px 0 10px;color:var(--mute);font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px 16px}
+.row{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.5}
+.row:last-child{border-bottom:0}
+.row i{font-style:normal;font-size:22px;width:30px;text-align:center}
+a.level{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--fg);background:linear-gradient(135deg,#143a22,#0c2415);border:1px solid #3c7a4f;border-radius:18px;padding:18px 16px;box-shadow:0 0 24px #1f6b2e55}
+a.level:active{transform:scale(.98)}
+a.level .ic{font-size:40px}
+a.level b{display:block;font-size:22px}
+a.level small{color:var(--mute);font-size:14px}
+a.level .go{margin-inline-start:auto;font-size:26px;color:#7fd99a}
+</style>
+</head>
+<body>
+<main>
+  <h1>جري في <span>الغابة</span></h1>
+  <p class="sub">الدنيا ليل، ومعاك كشاف بس.. متخبطش في حاجة</p>
+
+  <h2>طريقة التحكم</h2>
+  <div class="card">
+    <div class="row"><i>🔘</i><div>بتجري لقدام لوحدك، وبتتحرك يمين وشمال بحرية جوه ممر في الغابة. استخدم زرار <b>A</b> و<b>D</b> على الشاشة أو اسحب بصباعك</div></div>
+    <div class="row"><i>⌨️</i><div>على الكمبيوتر: A / D أو الأسهم للحركة، و Space عشان تنط</div></div>
+    <div class="row"><i>🏃</i><div>سرعتك بتزيد مع الوقت</div></div>
+    <div class="row"><i>🪨</i><div>الأشجار الواقفة والصخور الكبيرة لازم تتفاداها، أما الجذوع الواقعة والصخور الصغيرة فتنط فوقها بزرار ⤒</div></div>
+    <div class="row"><i>🔦</i><div>الكشاف بيضعف بسرعة (حوالي 20 ثانية) وبعدها الدنيا بتضلم</div></div>
+    <div class="row"><i>🔋</i><div>لمّ البطاريات الخضرا اللي بتلمع عشان النور يرجع، والشريط فوق بيوريك الباقي</div></div>
+  </div>
+
+  <h2>اختار المرحلة</h2>
+  <a class="level" href="levels/forest.html">
+    <span class="ic">🌲</span>
+    <span><b>الغابة</b><small id="best">لسه ماجربتهاش</small></span>
+    <span class="go">‹</span>
+  </a>
+</main>
+<script>
+try{
+  var b=localStorage.getItem('forestBest');
+  if(b&&+b>0)document.getElementById('best').textContent='أفضل مسافة: '+b+' م';
+}catch(e){}
+</script>
+</body>
+</html>
